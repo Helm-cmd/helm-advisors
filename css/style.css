@@ -15,7 +15,7 @@
 
   --sky-top: #f3ede3; /* the scene at the top of the page */
   --sky-low: #e2c6b0;
-  --sun: #fdf7ec;
+  --sun: #fbe9b7;
   --hill-1: #c3b5ae;
   --hill-2: #8f949f;
   --hill-3: #5f6f85;
@@ -201,7 +201,7 @@ h3 { font-size: 1.5rem; font-stretch: 110%; font-weight: 700; line-height: 1.2; 
 .services h3 { margin-top: 24px; }
 .services > ul > li > :is(h3, p, ul) { padding-inline: clamp(20px, 2vw, 32px); }
 .services > ul > li:first-child > :is(h3, p, ul) { padding-left: var(--gutter); }
-.services p { margin-top: 8px; max-width: 22em; }
+.services p { margin-top: 8px; max-width: 22em; text-wrap: pretty; }
 .includes { margin-top: 18px; color: var(--deep); font-weight: 600; line-height: 1.85; }
 
 /* Approach: ends in the sea, which becomes the next section */
