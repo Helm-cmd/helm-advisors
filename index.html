@@ -162,12 +162,13 @@
         <a href="mailto:info@helmadvisors.com">info@helmadvisors.com</a>
       </div>
 
-      <!-- FormSubmit (formsubmit.co) emails each request to the address in "action".
-           The first time the form is sent from the live site, FormSubmit emails that
-           address an activation link. Click it once and requests start arriving. -->
-      <form action="https://formsubmit.co/info@helmadvisors.com" method="post" aria-labelledby="contact-title">
-        <input type="hidden" name="_subject" value="New consultation request">
-        <input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <!-- Formspree (formspree.io) receives each request and emails it to the address set
+           in the form's settings there. "subject" sets the email's subject line, "email"
+           is used for replies, and "_gotcha" is a hidden trap: if a bot fills it in,
+           Formspree ignores the request. -->
+      <form action="https://formspree.io/f/xgaylznb" method="post" aria-labelledby="contact-title">
+        <input type="hidden" name="subject" value="New consultation request">
+        <input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div>
           <label for="name">Name</label>
           <input id="name" name="name" type="text" autocomplete="name" required>
