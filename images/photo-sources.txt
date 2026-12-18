@@ -1,24 +1,26 @@
-All photos are released under CC0 1.0 (public domain dedication).
+Service photos: Unsplash License (free for business use, no credit required).
+https://unsplash.com/license
+Kept here for your records.
+
+strategy-chart.jpg
+  stephan de MARANTHI
+  https://unsplash.com/photos/sextant-watch-dividers-and-ruler-on-map-bjvi42lVjDI
+
+cloud-sunrise.jpg
+  Sergio Zhukov
+  https://unsplash.com/photos/clouds-blanket-the-landscape-at-sunrise-VKoJ-r56NyA
+
+security-fingerprint.jpg
+  ENG-HS
+  https://unsplash.com/photos/a-close-up-of-a-cell-phone-on-a-table-vlZT9WZM0HU
+
+support-wheel.jpg
+  Clay Banks
+  https://unsplash.com/photos/a-persons-hand-on-the-steering-wheel-of-a-boat--kxZfr75xbE
+
+City photo: CC0 1.0 (public domain dedication). No credit is required.
 https://creativecommons.org/publicdomain/zero/1.0/
-No credit is required. Kept here for your records.
-
-strategy.jpg
-  Alejandro Escamilla
-  https://commons.wikimedia.org/wiki/File:Two_people_meeting_with_iphone_and_ipad_(Unsplash).jpg
-
-cloud.jpg
-  Pixel.la Free Stock Photos
-  https://commons.wikimedia.org/wiki/File:Apple-desk-office-technology_(24218133962).jpg
-
-security.jpg
-  Cristina Gottardi
-  https://commons.wikimedia.org/wiki/File:Cristina_Gottardi_2017-01-19_(Unsplash).jpg
-
-support.jpg
-  Alejandro Escamilla
-  https://commons.wikimedia.org/wiki/File:Man_typing_on_laptop_(Unsplash).jpg
 
 new-york.jpg
   Michael Discenza
   https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_Skyline_in_Evening_(Unsplash_5omwAMDxmkU).jpg
-
